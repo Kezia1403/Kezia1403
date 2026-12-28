@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080014,35:24104A,70:5332A8,100:00C6FF&text=KEZIA%20SARA%20KURIAKOSE&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20CLOUD%20COMPUTING&descSize=16&descAlignY=58&section=header" alt="Header Banner" />
+<img width="100%" src="./header.svg" alt="Header Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=9B8AFF&center=true&vCenter=true&width=750&lines=Hello+World!+I%27m+Kezia+%F0%9F%91%8B;Aspiring+Data+Scientist+%F0%9F%93%8A;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Exploring+the+World+of+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+Intelligent+Solutions+%E2%9C%A8" alt="Typing intro" />
 
