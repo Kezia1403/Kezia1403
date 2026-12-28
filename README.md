@@ -1,6 +1,5 @@
 <div align="center">
-
-<img width="100%" src="./header.svg" alt="Header Banner" />
+<img width="100%" src="https://raw.githubusercontent.com/Kezia1403/Kezia1403/main/header.svg?v=2" alt="Header Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=700&color=9B8AFF&center=true&vCenter=true&width=750&lines=Hello+World!+I%27m+Kezia+%F0%9F%91%8B;Aspiring+Data+Scientist+%F0%9F%93%8A;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Exploring+the+World+of+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+Intelligent+Solutions+%E2%9C%A8" alt="Typing intro" />
 
