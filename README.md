@@ -1,228 +1,248 @@
 
-<!-- ===================================================== -->
-<!--                 KEZIA GITHUB PROFILE                  -->
-<!-- ===================================================== -->
+<!-- ===================================================
+     KEZIA SARA KURIAKOSE | PERSONAL DEVELOPER PORTFOLIO
+     Theme: Midnight Aurora | Purple | Cyan
+==================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080014,30:25104B,65:5332A8,100:00B4D8&text=KEZIA%20SARA%20KURIAKOSE&fontSize=37&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=DATA%20SCIENCE%20%7C%20AI%20%26%20MACHINE%20LEARNING&descSize=15&descAlignY=57"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:301060,100:0077B6&height=220&section=header&text=Kezia%20Sara%20Kuriakose&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Aspiring%20Data%20Scientist%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=17"/>
-
-<!-- TYPING ANIMATION -->
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=BCA6FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Exploring+Data+Science+%F0%9F%93%8A;Building+Intelligent+AI+Solutions+%F0%9F%A4%96;Learning+AWS+%26+Google+Cloud+%E2%98%81%EF%B8%8F;Turning+Ideas+Into+Impact+%E2%9C%A8" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=9B8AFF&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I'm+Kezia+%F0%9F%91%8B;Aspiring+Data+Scientist+%F0%9F%93%8A;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Intelligent+Solutions+%E2%9C%A8;Cloud+Learner+%7C+Tech+Explorer+%E2%98%81%EF%B8%8F" alt="Typing introduction"/>
 
 <br/>
 
-<h3>✨ Turning Data Into Insights & Ideas Into Impact ✨</h3>
-
 <a href="https://github.com/Kezia1403">
-<img src="https://img.shields.io/badge/GitHub-Kezia1403-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-Kezia1403-9B8AFF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/Kezia1403?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-My%20Projects-00B4D8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=Kezia1403&label=PROFILE+VIEWS&color=9b72cf&style=for-the-badge"/>
+<br/><br/>
+
+*"Turning curiosity into code, data into insights, and ideas into impact."*
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-<h2>👩‍💻 About Me</h2>
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-Hello! I'm **Kezia Sara Kurikose**, a Third-Year Computer Science Engineering student specializing in Data Science at St. Vincent Pallotti College of Engineering.
+### Hey! I'm Kezia 👋
 
-I'm passionate about exploring how technology, data and artificial intelligence can solve real-world problems and transform ideas into practical solutions.
+I'm a **Third-Year Computer Science Engineering student specializing in Data Science** at St. Vincent Pallotti College of Engineering.
 
-- 📊 Interested in Data Science and Data Analytics.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and NLP.
-- ☁️ Developing cloud computing skills through AWS and Google Cloud.
-- 🏆 Hackathon participant passionate about innovation and teamwork.
-- 💡 Building practical projects and continuously learning new technologies.
-- 🎯 Focused on growing as a Data Science and AI professional.
+I love exploring the intersection of data, technology and intelligence to build solutions that make a difference.
+
+- 📊 Exploring Data Science & Analytics
+- 🤖 Learning AI, Machine Learning & NLP
+- ☁️ Exploring AWS & Google Cloud
+- 🧠 Interested in intelligent, data-driven applications
+- 🏆 Hackathon participant and collaborative problem solver
+- 🚀 Building projects and sharing my learning journey
+
+</td>
+<td width="35%" align="center">
+
+<img src="https://avatars.githubusercontent.com/u/195577528?u=64765543d2ab91775020921021735d1fc91d16eb&v=4" width="190" alt="Kezia's GitHub profile picture"/>
+
+<br/>
+
+**DATA SCIENCE STUDENT**
+
+<sub>India 🇮🇳</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
-<!-- TECH STACK -->
-
-<h2>🛠️ My Technical Toolkit</h2>
-
-<h3>💻 Programming Languages</h3>
+<h2 align="center">✦ MY TECH ARSENAL ✦</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,r,mysql&theme=dark&perline=7"/>
+### 💻 Programming Languages
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,r,mysql&theme=dark&perline=6"/>
 
-<h3>📊 Data Analytics</h3>
-
-<div align="center">
+### 📈 Data Analytics & Visualization
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
 
-</div>
-
-<h3>🤖 AI & Machine Learning</h3>
-
-<div align="center">
+### 🤖 Artificial Intelligence & Machine Learning
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"/>
 
+<br/>
+
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Natural_Language_Processing-8A2BE2?style=for-the-badge"/>
 
-</div>
+### 🌐 Web Development
 
-<h3>🌐 Web Development</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,sqlite&theme=dark&perline=6"/>
 
-<div align="center">
+### ☁️ Cloud & Developer Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,sqlite&theme=dark"/>
-
-</div>
-
-<h3>☁️ Cloud Computing & Tools</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vscode,jupyter&theme=dark&perline=7"/>
+<img src="https://skillicons.dev/icons?i=aws,gcp,git,github,vscode,jupyter&theme=dark&perline=6"/>
 
 </div>
 
 ---
 
-<!-- CURRENT LEARNING -->
+<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
 
-<h2>☁️ Cloud & Technical Learning</h2>
-
-- Google Cloud Skill Badges and hands-on labs.
-- Cloud infrastructure, IAM and service accounts.
-- Google Cloud Storage, Vision API and language APIs.
-- Gemini-powered applications.
-- AWS cloud services and infrastructure.
-- Machine Learning, NLP and AI-powered solutions.
-
----
-
-<!-- FEATURED PROJECTS -->
-
-<h2>🚀 Featured Projects</h2>
+<div align="center">
 
 <table width="100%">
 <tr>
-
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <h3>🛡️ Smart Contract Vulnerability Detection</h3>
 
-<p>Machine Learning-based classification of smart contract vulnerabilities using code-related features.</p>
+<p>Applying Machine Learning to identify and classify smart contract vulnerabilities using code-based features.</p>
 
-<p><strong>Technologies:</strong></p>
+**Tech Stack**
 
-<p>Python · Machine Learning · TF-IDF</p>
+`Python` `Scikit-learn` `TF-IDF` `Machine Learning`
 
-<a href="https://github.com/Kezia1403/Smart-Contract-Vulnerability-Detection-using-Machine-Learning">View Project →</a>
+<a href="https://github.com/Kezia1403/Smart-Contract-Vulnerability-Detection-using-Machine-Learning">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-9B8AFF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 <h3>💳 Fraud Detection</h3>
 
-<p>A Data Science project exploring fraud detection through data analysis and machine learning.</p>
+<p>Exploring data analysis and machine learning approaches for fraud detection and predictive classification.</p>
 
-<p><strong>Technologies:</strong></p>
+**Tech Stack**
 
-<p>Python · Data Analysis · Machine Learning</p>
+`Python` `Data Analysis` `Machine Learning`
 
-<a href="https://github.com/Kezia1403/Fraud_detection">View Project →</a>
+<a href="https://github.com/Kezia1403/Fraud_detection">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00B4D8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
-
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 <h3>🧠 Brain MRI Preprocessing CNN</h3>
 
-<p>Brain MRI image visualization, preprocessing, normalization and CNN-based feature extraction.</p>
+<p>Visualizing brain MRI images and performing preprocessing, normalization and CNN-based feature extraction.</p>
 
-<p><strong>Technologies:</strong></p>
+**Tech Stack**
 
-<p>Python · CNN · Deep Learning</p>
+`Python` `CNN` `Deep Learning` `Medical Imaging`
 
-<a href="https://github.com/Kezia1403/Brain_MRI_Preprocessing_CNN">View Project →</a>
+<a href="https://github.com/Kezia1403/Brain_MRI_Preprocessing_CNN">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00B4D8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+<td width="50%" valign="top">
 
+<h3>🎵 More Projects Coming Soon</h3>
+
+<p>Continuously experimenting with Data Science, AI-powered applications, NLP and cloud technologies.</p>
+
+**My focus**
+
+`Innovation` `Research` `Learning` `Building`
+
+<a href="https://github.com/Kezia1403?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-9B8AFF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
 </tr>
 </table>
 
+</div>
+
 ---
 
-<!-- GITHUB STATISTICS -->
-
-<h2>📊 GitHub Statistics</h2>
+<h2 align="center">✦ CLOUD & CONTINUOUS LEARNING ✦</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kezia1403&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BCA6FF&icon_color=9B72CF&text_color=FFFFFF"/>
+<img src="https://img.shields.io/badge/GOOGLE_CLOUD-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/AMAZON_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/GEMINI_AI-8E75FF?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+
+</div>
+
+- Exploring Google Cloud Skill Badges and practical cloud labs.
+- Learning IAM, service accounts and cloud infrastructure.
+- Exploring Cloud Storage, Vision API and language APIs.
+- Experimenting with Gemini-powered applications.
+- Strengthening AWS cloud computing knowledge.
+
+---
+
+<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kezia1403&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BCA6FF&icon_color=00B4D8&text_color=FFFFFF"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kezia1403&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BCA6FF&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="60%" src="https://streak-stats.demolab.com?user=Kezia1403&theme=midnight-purple&hide_border=true&background=0D1117&ring=BCA6FF&fire=9B72CF&currStreakLabel=BCA6FF"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=Kezia1403&theme=midnight-purple&hide_border=true&background=0D1117&ring=BCA6FF&fire=00B4D8&currStreakLabel=BCA6FF"/>
 
 </div>
 
 ---
 
-<!-- ACTIVITY GRAPH -->
-
-<h2>🔥 GitHub Contribution Activity</h2>
+<h2 align="center">✦ MY CODING JOURNEY ✦</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kezia1403&bg_color=0d1117&color=c9d1d9&line=9b72cf&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kezia1403&bg_color=0D1117&color=BCA6FF&line=00B4D8&point=FFFFFF&area=true&area_color=5332A8&hide_border=true&custom_title=My%20Contribution%20Journey" alt="GitHub contribution activity"/>
 
 </div>
 
 ---
 
-<!-- CONNECT -->
-
-<h2>🤝 Let's Connect</h2>
+<h2 align="center">✦ LET'S CONNECT ✦</h2>
 
 <div align="center">
 
 <a href="https://github.com/Kezia1403">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<!-- Replace with your actual LinkedIn profile URL -->
-
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <br/><br/>
 
-<h3>✨ Dream • Explore • Build • Inspire ✨</h3>
+### 💜 Always Learning. Always Building. Always Growing.
 
-<p><i>Always curious, continuously learning, and excited to turn ideas into impact!</i></p>
+**Dream Big • Stay Curious • Build Something Meaningful**
 
-<!-- ANIMATED FOOTER -->
+<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:301060,100:090014&height=120&section=footer&animation=twinkling"/>
+<img src="https://komarev.com/ghpvc/?username=Kezia1403&label=PROFILE+VISITORS&color=9B8AFF&style=for-the-badge"/>
 
 </div>
 
-<!-- ===================================================== -->
-<!--                    END OF README                      -->
-<!-- ===================================================== -->
+<!-- ANIMATED FOOTER -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,40:25104B,75:5332A8,100:00B4D8&height=140&section=footer&animation=twinkling"/>
+
