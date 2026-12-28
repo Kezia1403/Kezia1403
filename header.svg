@@ -6,18 +6,23 @@
 <stop offset=".7" stop-color="#5332A8"/>
 <stop offset="1" stop-color="#00C6FF"/>
 </linearGradient>
+<path id="s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#fff"/>
 </defs>
-<path fill="url(#g)" d="M0 0H1000V195C860 235 780 230 700 200S520 167 420 212S230 255 140 225C90 212 40 208 0 192Z">
-<animate attributeName="d" dur="12s" repeatCount="indefinite" values="M0 0H1000V195C860 235 780 230 700 200S520 167 420 212S230 255 140 225C90 212 40 208 0 192Z;M0 0H1000V225C860 265 780 245 700 215S520 150 420 195S230 230 140 200C90 212 40 208 0 192Z;M0 0H1000V195C860 235 780 230 700 200S520 167 420 212S230 255 140 225C90 212 40 208 0 192Z"/>
+<style>
+.a{animation:t 1.2s ease-in-out infinite}
+.b{animation:t 1.8s ease-in-out .6s infinite}
+.c{animation:t 1.5s ease-in-out .3s infinite}
+@keyframes t{0%,100%{opacity:.05}50%{opacity:1}}
+.m{animation:m 3s linear infinite}
+@keyframes m{0%{transform:translate(0,0);opacity:1}60%,100%{transform:translate(400px,130px);opacity:0}}
+</style>
+<path fill="url(#g)" d="M0 0H1000V195C850 250 700 140 500 200S150 260 0 190Z">
+<animate attributeName="d" dur="4s" repeatCount="indefinite" values="M0 0H1000V195C850 250 700 140 500 200S150 260 0 190Z;M0 0H1000V225C850 160 700 260 500 190S150 150 0 230Z;M0 0H1000V195C850 250 700 140 500 200S150 260 0 190Z"/>
 </path>
-<g fill="#fff">
-<g><animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/>
-<circle cx="30" cy="42" r="2.8"/><circle cx="232" cy="48" r="1.5"/><circle cx="410" cy="25" r="1.2"/><circle cx="680" cy="56" r="2"/><circle cx="905" cy="30" r="1.4"/><circle cx="330" cy="180" r="1.6"/><circle cx="800" cy="175" r="1.2"/>
-</g>
-<g><animate attributeName="opacity" values=".15;1;.15" dur="3s" repeatCount="indefinite"/>
-<circle cx="140" cy="160" r="1.8"/><circle cx="483" cy="47" r="1.4"/><circle cx="787" cy="78" r="2.2"/><circle cx="950" cy="147" r="2.4"/><circle cx="90" cy="100" r="1.1"/><circle cx="625" cy="167" r="1.8"/><circle cx="580" cy="30" r="1"/>
-</g>
-</g>
+<g class="a"><use href="#s" x="40" y="45"/><use href="#s" x="410" y="30"/><use href="#s" x="790" y="75"/><use href="#s" x="330" y="175"/></g>
+<g class="b"><use href="#s" x="150" y="150"/><use href="#s" x="630" y="40"/><use href="#s" x="950" y="140"/><use href="#s" x="220" y="35"/></g>
+<g class="c"><use href="#s" x="90" y="100"/><use href="#s" x="860" y="35"/><use href="#s" x="690" y="170"/><use href="#s" x="520" y="55"/></g>
+<line class="m" x1="100" y1="20" x2="160" y2="40" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
 <g fill="#fff" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle" font-weight="700">
 <text x="500" y="108" font-size="38">KEZIA SARA KURIAKOSE</text>
 <text x="500" y="154" font-size="16" letter-spacing="1.5">AI | DATA SCIENCE | CLOUD COMPUTING</text>
