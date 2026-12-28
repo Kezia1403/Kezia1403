@@ -127,8 +127,8 @@
 <div align="center">
 
 <h1>📊 MY GITHUB DASHBOARD</h1>
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kezia1403&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BCA6FF&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub Stats" />
-<img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kezia1403&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=BCA6FF&text_color=FFFFFF" alt="Top Languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kezia1403&theme=github_dark" alt="GitHub Stats" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kezia1403&theme=github_dark" alt="Top Languages" />
 <br />
 <img width="65%" src="https://streak-stats.demolab.com?user=Kezia1403&theme=midnight-purple&hide_border=true&background=0D1117&ring=BCA6FF&fire=00D9FF&currStreakLabel=BCA6FF" alt="GitHub Streak" />
 
